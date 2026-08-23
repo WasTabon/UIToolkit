@@ -1,0 +1,3 @@
+<linker>
+    <assembly fullname="UITweenKit" preserve="all"/>
+</linker>

@@ -1,0 +1,37 @@
+namespace UITweenKit
+{
+    public enum Ease
+    {
+        Linear,
+        InQuad,
+        OutQuad,
+        InOutQuad,
+        InCubic,
+        OutCubic,
+        InOutCubic,
+        InSine,
+        OutSine,
+        InOutSine,
+        OutBack,
+        OutElastic,
+        OutBounce,
+        InQuart,
+        OutQuart,
+        InOutQuart,
+        InQuint,
+        OutQuint,
+        InOutQuint,
+        InExpo,
+        OutExpo,
+        InOutExpo,
+        InCirc,
+        OutCirc,
+        InOutCirc,
+        InBack,
+        InOutBack,
+        InElastic,
+        InOutElastic,
+        InBounce,
+        InOutBounce
+    }
+}

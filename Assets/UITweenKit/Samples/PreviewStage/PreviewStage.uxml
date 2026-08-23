@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement style="flex-grow: 1; align-items: center; justify-content: center; background-color: rgb(30, 30, 34);">
+        <ui:VisualElement name="AssetTarget" style="width: 90px; height: 90px; background-color: rgb(217, 102, 178); border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;" />
+        <ui:Label text="AssetTarget preview stage" style="color: rgb(204, 204, 217); font-size: 12px; margin-top: 10px;" />
+    </ui:VisualElement>
+</ui:UXML>

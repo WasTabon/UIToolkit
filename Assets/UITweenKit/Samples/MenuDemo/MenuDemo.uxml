@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="MenuDemo.uss" />
+    <ui:VisualElement name="Root" class="root">
+        <ui:VisualElement name="Panel" class="panel">
+            <ui:Label text="UI Tween Kit" class="title" />
+            <ui:Button text="Play" name="btn-play" class="menu-button" />
+            <ui:Button text="Options" name="btn-options" class="menu-button" />
+            <ui:Button text="Quit" name="btn-quit" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

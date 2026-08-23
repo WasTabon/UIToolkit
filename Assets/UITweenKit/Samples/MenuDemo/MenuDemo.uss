@@ -1,0 +1,37 @@
+.root {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(18, 18, 22);
+}
+
+.panel {
+    width: 280px;
+    padding: 24px;
+    border-radius: 14px;
+    background-color: rgb(30, 30, 38);
+    align-items: stretch;
+}
+
+.title {
+    font-size: 22px;
+    color: rgb(240, 240, 245);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 18px;
+}
+
+.menu-button {
+    height: 44px;
+    margin-top: 8px;
+    border-radius: 8px;
+    background-color: rgb(58, 102, 220);
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    border-width: 0;
+    transform-origin: center;
+}
+
+.menu-button:hover {
+    background-color: rgb(78, 122, 240);
+}

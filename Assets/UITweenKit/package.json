@@ -1,0 +1,20 @@
+{
+  "name": "com.yourname.uitweenkit",
+  "version": "1.0.0",
+  "displayName": "UI Tween Kit",
+  "description": "Tween animations for Unity UI Toolkit: a concise chainable C# API, juice effects, sequences, and a visual keyframe editor with live scene preview. Works with Built-in, URP and HDRP.",
+  "unity": "2022.3",
+  "keywords": [
+    "ui toolkit",
+    "uitk",
+    "ui elements",
+    "tween",
+    "animation",
+    "sequence",
+    "motion",
+    "game feel"
+  ],
+  "author": {
+    "name": "Your Name"
+  }
+}
